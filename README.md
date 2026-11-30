@@ -26,4 +26,4 @@ It only changes volume. There are no filters, no saturation and no colouring. Wh
 **Save As / Load** opens the usual file window (`.envshaper` files).
 
 ## Build
-GitHub Actions builds the Windows VST3 on every push and runs it through pluginval at strictness 10. To get it: **Actions → latest run → EnvShaper-VST3-Windows**. Copy `EnvShaper.vst3` to `C:\Program Files\Common Files\VST3`.
+GitHub Actions builds the Windows VST3 on every push. To get it: **Actions → latest run → EnvShaper-VST3-Windows**. Copy `EnvShaper.vst3` to `C:\Program Files\Common Files\VST3`.
